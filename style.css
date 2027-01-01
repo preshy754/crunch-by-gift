@@ -55,3 +55,12 @@ nav strong{font-size:15px}
 .stars-card{display:none}
 .badge{font-size:11px;padding:5px 10px}
 .hero img{object-position:65% center}
+.hero{min-height:0}
+.hero div{padding:16px 16px 18px;background:linear-gradient(90deg,#fdf0e6 58%,rgba(253,240,230,.55) 80%,transparent)}
+.hero img{left:auto;right:0;width:54%;object-position:center}
+.hero h1{font-size:24px;line-height:1.12;margin:8px 0 5px}
+.hero .sub{font-size:12.5px;max-width:190px;line-height:1.4}
+.hero .btn{padding:9px 15px;font-size:13px;margin-top:4px}
+.badge{font-size:10.5px;padding:4px 9px}
+.hero .note,.stars-card{display:none}
+nav{padding:10px 14px}nav strong{font-size:13.5px}nav a{padding:7px 12px;font-size:12.5px}
