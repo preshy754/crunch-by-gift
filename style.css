@@ -64,3 +64,4 @@ nav strong{font-size:15px}
 .badge{font-size:10.5px;padding:4px 9px}
 .hero .note,.stars-card{display:none}
 nav{padding:10px 14px}nav strong{font-size:13.5px}nav a{padding:7px 12px;font-size:12.5px}
+.hero div{background:linear-gradient(90deg,#fdf0e6 0 57%,transparent 57.5%)}
