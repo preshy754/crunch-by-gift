@@ -16,3 +16,9 @@ const render=(id,items)=>document.getElementById(id).innerHTML=items.map(i=>`<ar
 render("menu-cruch",cruch); render("menu-mishai",mishai);
 const reviews=["It was sweet and soft","Its big oo","Thank u very much, I appreciate it. Don't worry, I will refer you"];
 document.getElementById("reviews").innerHTML=reviews.map(r=>`<article class="review"><div class="stars">★★★★★</div><p>"${r}"</p></article>`).join("");
+function showMenu(which){
+  document.getElementById("menu-cruch").style.display=which==="cruch"?"grid":"none";
+  document.getElementById("menu-mishai").style.display=which==="mishai"?"grid":"none";
+  document.getElementById("tab-cruch").classList.toggle("active",which==="cruch");
+  document.getElementById("tab-mishai").classList.toggle("active",which==="mishai");
+}

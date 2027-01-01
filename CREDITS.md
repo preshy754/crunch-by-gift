@@ -1,4 +1,4 @@
-# Borrowed images
+﻿# Borrowed images
 
 Temporary placeholders borrowed from Wikimedia Commons via Wikipedia article images. Replace with Crunch by Gift photos when available.
 
@@ -9,4 +9,5 @@ Temporary placeholders borrowed from Wikimedia Commons via Wikipedia article ima
 - shortbread.jpg : Shortbread_House_round_biscuit_.jpg - https://commons.wikimedia.org/wiki/File:Shortbread_House_round_biscuit_.jpg
 - sausage-noodles.jpg : Yakisoba_-_01.jpg - https://commons.wikimedia.org/wiki/File:Yakisoba_-_01.jpg
 - mishai.jpg : Egg_Sandwich.jpg - https://commons.wikimedia.org/wiki/File:Egg_Sandwich.jpg
-- stir-fried-noodles.jpg : Chow_mein_1_by_ywcheung.jpg - https://commons.wikimedia.org/wiki/File:Chow_mein_1_by_ywcheung.jpg
+- stir-fried-noodles.jpg : Homemade_Chow_mein_with_shrimps_and_meat_with_a_choy_and_Choung.jpg - https://commons.wikimedia.org/wiki/File:Homemade_Chow_mein_with_shrimps_and_meat_with_a_choy_and_Choung.jpg
+

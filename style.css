@@ -17,3 +17,12 @@ main{max-width:760px;margin:auto;padding:8px 16px 35px}h2{font-family:Georgia,se
 footer{background:#2e1a10;color:#f5d7ae;text-align:center;padding:28px 18px}footer strong{font-family:Georgia,serif;color:#fff6ea;font-size:20px}
 @media(max-width:520px){.hero img{height:460px}.item img{width:72px;height:72px}.item a{padding:9px 11px}}
 
+.tabs{display:flex;background:#fff;border:1px solid #f0ddc8;border-radius:40px;padding:5px;margin:22px 0 18px;position:sticky;top:62px;z-index:4}
+.tabs button{flex:1;border:0;background:transparent;padding:13px 6px;border-radius:40px;font-family:Georgia,serif;font-size:16px;color:#2e1a10;cursor:pointer}
+.tabs button.active{background:#2e1a10;color:#fff6ea}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.item{flex-direction:column;align-items:stretch;gap:8px;padding:10px;margin:0}
+.item img{width:100%;height:130px;border-radius:12px}
+.item h3{font-size:16px}.item p{font-size:12.5px}
+.item a{margin:auto 0 0;text-align:center}
+nav strong{font-size:15px}
