@@ -1,6 +1,6 @@
 ﻿# Crunch by Gift x Mishai Spot
 
-One-page ordering website for a home bakery and mai shai spot.
+One-page ordering website for a home bakery and mishai spot.
 Customers browse the menu and order through WhatsApp with a prefilled message for each item.
 
 Live: https://crunch-by-gift.pages.dev
@@ -15,3 +15,4 @@ Live: https://crunch-by-gift.pages.dev
 
 ## Built with
 HTML, CSS, JavaScript. Hosted on Cloudflare Pages with automatic deployment from GitHub.
+
