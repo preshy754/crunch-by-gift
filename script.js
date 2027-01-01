@@ -5,7 +5,7 @@
 ["Meat Pie","images/meat-pie.jpg","Golden, flaky pie with rich meat filling."],
 ["Puff Puff","images/puff-puff.jpg","Soft, golden, sweet puff puff."],
 ["Cookies & Snacks","images/cookies.jpg","Fresh and crunchy, perfect for snacking and sharing."],
-["Shortbread Cookies","images/shortbread.jpg","Buttery, melt-in-your-mouth shortbread."]];
+["Popcorn","images/popcorn.jpg","Fresh, crunchy popcorn for snacking."],["Shortbread Cookies","images/shortbread.jpg","Buttery, melt-in-your-mouth shortbread."]];
 const mishai=[["Stir-Fried Noodles","images/stir-fried-noodles.jpg","Hot stir-fried noodles, mai shai style."],
 ["Egg Noodles","images/noodles.jpg","Tasty noodles with egg."],
 ["Sausage & Egg Noodles","images/sausage-noodles.jpg","Noodles loaded with sausage and egg."],
@@ -20,6 +20,7 @@ function showMenu(which){
   document.getElementById("tab-crunch").classList.toggle("active",which==="crunch");
   document.getElementById("tab-mishai").classList.toggle("active",which==="mishai");
 }
+
 
 
 
