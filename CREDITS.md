@@ -9,3 +9,4 @@ Temporary placeholders borrowed from Wikimedia Commons via Wikipedia article ima
 - shortbread.jpg : Shortbread_House_round_biscuit_.jpg - https://commons.wikimedia.org/wiki/File:Shortbread_House_round_biscuit_.jpg
 - sausage-noodles.jpg : Yakisoba_-_01.jpg - https://commons.wikimedia.org/wiki/File:Yakisoba_-_01.jpg
 - mishai.jpg : Egg_Sandwich.jpg - https://commons.wikimedia.org/wiki/File:Egg_Sandwich.jpg
+- stir-fried-noodles.jpg : Chow_mein_1_by_ywcheung.jpg - https://commons.wikimedia.org/wiki/File:Chow_mein_1_by_ywcheung.jpg
