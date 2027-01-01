@@ -74,3 +74,12 @@ nav{padding:10px 14px}nav strong{font-size:13.5px}nav a{padding:7px 12px;font-si
 .hero div{background:linear-gradient(90deg,rgba(253,240,230,.95) 0 38%,rgba(253,240,230,.35) 58%,transparent 78%)}
 .hero img{left:0;width:100%;object-position:72% center}
 .hero div{background:linear-gradient(90deg,rgba(253,240,230,.88) 0 34%,rgba(253,240,230,.25) 55%,transparent 72%)}
+@media(min-width:800px){
+.hero{height:560px}
+.hero img{object-position:68% 38%}
+.hero div{padding-left:8vw}
+.hero h1{font-size:68px;line-height:1.02}
+.hero p{font-size:20px;max-width:420px}
+main,section:not(.hero){max-width:1120px;margin-left:auto;margin-right:auto}
+article img{height:240px}
+}
