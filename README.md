@@ -1,8 +1,8 @@
-# Crunchy by Gift
+﻿# Crunch by Gift
 
 Snacks and treats business website with product gallery and ordering straight to WhatsApp.
 
-Live: https://crunchy-by-gift.pages.dev
+Live: https://crunch-by-gift.pages.dev
 
 ## Features
 - Product gallery with prices
@@ -13,3 +13,4 @@ Live: https://crunchy-by-gift.pages.dev
 HTML | CSS | JavaScript | Cloudflare Pages
 
 Built by [Presh](https://github.com/preshy754)
+
