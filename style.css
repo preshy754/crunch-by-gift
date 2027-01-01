@@ -26,3 +26,15 @@ footer{background:#2e1a10;color:#f5d7ae;text-align:center;padding:28px 18px}foot
 .item h3{font-size:16px}.item p{font-size:12.5px}
 .item a{margin:auto 0 0;text-align:center}
 nav strong{font-size:15px}
+.hero{display:flex;flex-direction:column;background:#fde3e9;padding:26px 18px 18px;text-align:center}
+.hero div{position:static;order:-1;background:none;padding:0 0 16px;color:#2e1a10}
+.hero h1{font-size:34px;line-height:1.15}
+.hero h1 span{color:#b84a6b}
+.hero p{color:#b84a6b}
+.hero img{height:300px;border-radius:20px}
+.hero{display:flex;flex-direction:column;background:#fde3e9;padding:26px 18px 18px;text-align:center}
+.hero div{position:static;order:-1;background:none;padding:0 0 16px;color:#2e1a10}
+.hero h1{font-size:34px;line-height:1.15}
+.hero h1 span{color:#b84a6b}
+.hero p{color:#b84a6b}
+.hero img{height:300px;border-radius:20px}
