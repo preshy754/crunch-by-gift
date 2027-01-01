@@ -67,3 +67,5 @@ nav{padding:10px 14px}nav strong{font-size:13.5px}nav a{padding:7px 12px;font-si
 .hero div{background:linear-gradient(90deg,#fdf0e6 0 57%,transparent 57.5%)}
 .hero img{width:50%}
 .hero div{background:linear-gradient(90deg,#fdf0e6 0 50%,rgba(253,240,230,.65) 56%,transparent 64%)}
+.hero img{left:0;right:auto;width:100%;object-position:78% center}
+.hero div{background:linear-gradient(90deg,rgba(253,240,230,.92) 0 42%,rgba(253,240,230,.45) 62%,rgba(253,240,230,.05) 85%)}
