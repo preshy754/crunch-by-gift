@@ -87,3 +87,5 @@ article img{height:240px}
 .hero div{max-width:560px}
 .hero h1,.hero p{width:480px;max-width:480px}
 }
+.tabs{position:static}
+@media(min-width:800px){.grid{grid-template-columns:repeat(4,1fr)}.item img{height:190px}}
